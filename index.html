@@ -5,34 +5,60 @@
         <title>車の維持費計算</title>
 </head>
 <body>
-    <h1>車の年間ガソリン代を計算する</h1>
+    <h1>車の年間維持費を比較する</h1>
 
-<p>
-    <label>燃費（km/L） :<input type="number" id="fuel" value="20"></label>
-</p>
-<p>
-    <label>年間走行距離（km） :<input type="number" id="km" value="8000"></label>
-</p>
-<p>
-    <label>ガソリン１Lの値段（円） :<input type="number" id="gas" value="170"></label>
-</p>
-<p>
-    <label>自動車税（円） :<input type="number" id="tax" value="30000"></label>
-</p>
-<p>
-    <label>任意保険（円） :<input type="number" id="insurance" value="50000"></label>
-</p>
-<p>
-    <label>車検費用（円） :<input type="number" id="inspection" value="100000"></label>
-</p>
-<p>
-    <label>駐車場代（円） :<input type="number" id="parking" value="120000"></label>
-</p>
 
-<button id="calc">計算する</button>
+    <h2>1台目</h2>
+    <p><label>車の名前:<input type="text" id="name1" value="フィット"></label></p>
+    <p>
+        <label>燃費（km/L） :<input type="number" id="fuel1" value="20"></label>
+    </p>
+    <p>
+        <label>年間走行距離（km） :<input type="number" id="km1" value="8000"></label>
+    </p>
+     <p>
+        <label>ガソリン１Lの値段（円） :<input type="number" id="gas1" value="170"></label>
+    </p>
+    <p>
+        <label>自動車税（円） :<input type="number" id="tax1" value="30500"></label>
+    </p>
+    <p>
+        <label>任意保険（円） :<input type="number" id="insurance1" value="60000"></label>
+    </p>
+    <p>
+        <label>車検費用（円） :<input type="number" id="inspection1" value="80000"></label>
+    </p>
+    <p>
+        <label>駐車場代（円） :<input type="number" id="parking1" value="5000"></label>
+    </p>
 
-<div id="result"></div>
+     <h2>2台目</h2>
+    <p><label>車の名前:<input type="text" id="name2" value="N-BOX"></label></p>
+    <p>
+        <label>燃費（km/L） :<input type="number" id="fuel2" value="21"></label>
+    </p>
+    <p>
+        <label>年間走行距離（km） :<input type="number" id="km2" value="8000"></label>
+    </p>
+     <p>
+        <label>ガソリン１Lの値段（円） :<input type="number" id="gas2" value="170"></label>
+    </p>
+    <p>
+        <label>自動車税（円） :<input type="number" id="tax2" value="10800"></label>
+    </p>
+    <p>
+        <label>任意保険（円） :<input type="number" id="insurance2" value="50000"></label>
+    </p>
+    <p>
+        <label>車検費用（円） :<input type="number" id="inspection2" value="60000"></label>
+    </p>
+    <p>
+        <label>駐車場代（円） :<input type="number" id="parking2" value="5000"></label>
+    </p>
+　　<button id="calc">比べる</button>
 
-<script src="main.js"></script>
+　　<div id="result"></div>
+
+　　<script src="main.js"></script>
 </body>
 </html>
